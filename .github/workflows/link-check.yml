@@ -3,6 +3,7 @@ name: Link check entities.geojson
 on:
   schedule:
     # Cada lunes a las 06:00 UTC (07:00 Madrid en invierno, 08:00 en verano).
+    # Lunes 06:00 UTC. Ver nota en sync-sheet.yml si deja de ejecutarse.
     - cron: '0 6 * * 1'
   workflow_dispatch:
   push:

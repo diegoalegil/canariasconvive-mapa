@@ -8,6 +8,9 @@ name: Sync Sheet → entities.geojson
 on:
   schedule:
     # Cada hora en punto. Bajar a '*/15 * * * *' si se quiere más reactivo.
+    # Si GitHub deja de lanzar el schedule (pasa tras periodos de inactividad
+    # o incidencias de cuenta), basta un commit que toque este archivo para
+    # que vuelva a registrarse. Comprobar en Actions que hay runs recientes.
     - cron: '0 * * * *'
   workflow_dispatch:
 
