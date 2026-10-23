@@ -1,0 +1,121 @@
+name: Vigilar que el sync sigue vivo
+
+# Un sync que falla se ve (el run sale rojo y llega un correo). Un sync que
+# DEJA DE EJECUTARSE no se ve: no hay run, no hay fallo, no hay aviso, y el
+# mapa se queda sirviendo los últimos datos buenos indefinidamente.
+#
+# Eso ya pasó en este repositorio: GitHub desactiva los workflows programados
+# tras 60 días sin actividad en el repo, el sync quedó parado y hubo que
+# re-registrarlo a mano (commit ee1f954, 13-09-2026). El ciclo se realimenta
+# solo, porque lo único que genera actividad aquí son los commits del propio
+# sync, y el sync solo commitea cuando el Sheet cambia.
+#
+# Este vigía rompe el ciclo por partida doble:
+#   1. Se pone ROJO si el sync no ha terminado bien en las últimas horas, con
+#      lo que el silencio pasa a generar el correo que antes no llegaba.
+#   2. Deja un latido commiteado cada pocas semanas. Lo que cuenta para los
+#      60 días es la actividad del repositorio, no que haya ejecuciones: sin
+#      ese commit, este vigía caducaría a la vez que el sync al que vigila y
+#      no quedaría nadie avisando.
+
+on:
+  schedule:
+    # Cada día a las 07:10 UTC, poco después del sync de las 07:00.
+    - cron: '10 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  actions: read      # leer el historial de ejecuciones del sync
+  contents: write    # escribir el latido que mantiene vivos los crons
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Comprobar que el sync corrió y terminó bien
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # El sync es horario; damos margen de sobra para los retrasos
+          # habituales de los cron de GitHub en horas punta.
+          HORAS_MAXIMAS: '6'
+        shell: python {0}
+        run: |
+          import json, os, subprocess, sys
+          from datetime import datetime, timezone
+
+          def gh(args):
+              return subprocess.run(['gh'] + args, capture_output=True, text=True, check=True).stdout
+
+          runs = json.loads(gh([
+              'run', 'list', '-R', os.environ['GITHUB_REPOSITORY'],
+              '--workflow', 'sync-sheet.yml', '--limit', '20',
+              '--json', 'createdAt,conclusion,status,url',
+          ]))
+
+          lineas = []
+          ahora = datetime.now(timezone.utc)
+          limite = float(os.environ['HORAS_MAXIMAS'])
+
+          exitosos = [r for r in runs if r['conclusion'] == 'success']
+          if not exitosos:
+              print('::error::El sync no tiene NINGUNA ejecución correcta en los últimos 20 intentos. '
+                    'Revisar la pestaña Actions.')
+              sys.exit(1)
+
+          ultimo = exitosos[0]
+          edad_h = (ahora - datetime.fromisoformat(ultimo['createdAt'].replace('Z', '+00:00'))).total_seconds() / 3600
+          lineas.append(f'Último sync correcto: hace {edad_h:.1f} h ({ultimo["createdAt"]})')
+
+          # Cuántos de los últimos intentos fallaron: un 503 suelto de Google es
+          # normal y ya se reintenta solo; varios seguidos no lo son.
+          recientes = runs[:5]
+          fallos = [r for r in recientes if r['conclusion'] == 'failure']
+          lineas.append(f'Fallos en los últimos {len(recientes)} intentos: {len(fallos)}')
+
+          resumen = os.environ.get('GITHUB_STEP_SUMMARY')
+          if resumen:
+              with open(resumen, 'a', encoding='utf-8') as fh:
+                  fh.write('## Vigilancia del sync\n\n' + '\n'.join(f'- {l}' for l in lineas) + '\n')
+          print('\n'.join(lineas))
+
+          problemas = []
+          if edad_h > limite:
+              problemas.append(
+                  f'El sync lleva {edad_h:.1f} h sin completarse con éxito (máximo {limite} h). '
+                  f'Lo más probable: GitHub ha desactivado el cron por inactividad — '
+                  f'comprobar en Actions que "Sync Sheet → entities.geojson" sigue habilitado '
+                  f'y lanzarlo a mano con "Run workflow".')
+          if len(fallos) >= 3:
+              problemas.append(
+                  f'{len(fallos)} de los últimos {len(recientes)} intentos han fallado: '
+                  f'no es un error puntual de Google. Último run: {runs[0]["url"]}')
+
+          for p in problemas:
+              print(f'::error::{p}')
+          sys.exit(1 if problemas else 0)
+
+      # Latido: si el repositorio lleva muchos días sin un solo commit, GitHub
+      # desactivará los cron por inactividad (ya pasó: ee1f954). Un commit cada
+      # pocas semanas reinicia ese contador. Solo escribe cuando hace falta, así
+      # que en un repositorio con movimiento normal no añade ruido.
+      - name: Latido para que los cron no caduquen
+        if: always()
+        env:
+          DIAS_SIN_COMMIT: '21'
+        run: |
+          ultimo=$(git log -1 --format=%ct)
+          dias=$(( ( $(date -u +%s) - ultimo ) / 86400 ))
+          echo "Último commit del repositorio: hace $dias días."
+          if [ "$dias" -lt "$DIAS_SIN_COMMIT" ]; then
+            echo "Hay actividad reciente; no hace falta latido."
+            exit 0
+          fi
+          date -u +%Y-%m-%dT%H:%MZ > .github/ultimo-latido.txt
+          git config user.name "Diego Alegil"
+          git config user.email "diegoalegil@users.noreply.github.com"
+          git add .github/ultimo-latido.txt
+          git commit -m "ci: latido para mantener activos los workflows programados"
+          git push
+          echo "Latido commiteado: los cron siguen vivos otros 60 días."

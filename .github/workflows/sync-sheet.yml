@@ -4,13 +4,18 @@ name: Sync Sheet → entities.geojson
 # y regenera entities.geojson. Si hay cambios respecto a lo que está en git,
 # commitea. Así el Sheet es la fuente de verdad editable por humanos y el mapa
 # (que carga entities.geojson) refleja los cambios en la siguiente ejecución.
+#
+# IMPORTANTE: main se publica tal cual en GitHub Pages, así que lo que este
+# workflow commitea entra en producción sin más filtro. Por eso el script se
+# niega a escribir el geojson ante cualquier señal de que el Sheet no está
+# donde se espera (secreto ausente, pestaña cambiada, cabeceras renombradas,
+# caída brusca del número de entidades): antes dejar el dato de ayer publicado
+# que publicar uno malo. Todos esos casos terminan en ::error:: + salida 1
+# para que el run se ponga rojo y llegue el aviso por correo.
 
 on:
   schedule:
     # Cada hora en punto. Bajar a '*/15 * * * *' si se quiere más reactivo.
-    # Si GitHub deja de lanzar el schedule (pasa tras periodos de inactividad
-    # o incidencias de cuenta), basta un commit que toque este archivo para
-    # que vuelva a registrarse. Comprobar en Actions que hay runs recientes.
     - cron: '0 * * * *'
   workflow_dispatch:
 
@@ -18,18 +23,27 @@ on:
 permissions:
   contents: write
 
+# Un sync a la vez. Dos ejecuciones solapadas se pisarían en el push final.
+concurrency:
+  group: sync-sheet
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # Acciones fijadas por commit (la versión, en el comentario): una
+      # etiqueta como v7 puede moverse; un commit, no.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: '3.12'
 
       - name: Instalar dependencias de Google
-        run: pip install --quiet google-auth google-api-python-client
+        # Versiones fijas: una actualización silenciosa de estas librerías no
+        # debe poder cambiar el contenido publicado sin que nadie lo decida.
+        run: pip install --quiet google-auth==2.62.0 google-api-python-client==2.201.0
 
       - name: Generar entities.geojson desde el Sheet
         env:
@@ -37,14 +51,24 @@ jobs:
           # variables → Actions → New repository secret. Nunca se commitea.
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
           SHEET_ID: '1d1C7lq26yGNujCa342oNf1uemxtjJErR_sgBQwqNUMo'
+          # Nombre exacto de la pestaña que contiene los datos buenos.
+          TAB_ESPERADA: 'Canarias Convive'
+          # Si el número de entidades cae más de este porcentaje respecto a lo
+          # ya publicado, se aborta sin escribir: es señal de que el Sheet está
+          # a medias (filtro puesto, filas cortadas, lectura parcial).
+          CAIDA_MAXIMA_PCT: '5'
         shell: python {0}
         run: |
           import json, os, sys
 
           sa_raw = os.environ.get('GCP_SA_KEY', '').strip()
           if not sa_raw:
-              print('::warning::GCP_SA_KEY no configurado todavía — se omite la sync.')
-              sys.exit(0)
+              # Antes esto era un ::warning:: + salida 0, así que si el secreto
+              # desaparecía (rotación, renombrado) el run salía VERDE sin
+              # sincronizar y el mapa se congelaba sin que nadie se enterara.
+              print('::error::GCP_SA_KEY ausente o vacío — no se puede leer el Sheet. '
+                    'Revisar Settings → Secrets and variables → Actions.')
+              sys.exit(1)
 
           from google.oauth2 import service_account
           from googleapiclient.discovery import build
@@ -55,13 +79,28 @@ jobs:
           svc = build('sheets', 'v4', credentials=creds)
           sheet_id = os.environ['SHEET_ID']
 
-          # Lee el nombre real de la primera pestaña (no asumir "Hoja 1").
-          meta = svc.spreadsheets().get(spreadsheetId=sheet_id).execute()
-          tab = meta['sheets'][0]['properties']['title']
+          # num_retries: la API de Sheets devuelve 503/502 transitorios varias
+          # veces al mes y tumbaban el run entero. googleapiclient reintenta
+          # con backoff exponencial solo en 5xx/429; un 403 o un 404 (permisos
+          # retirados, Sheet borrado) siguen fallando a la primera, como debe.
+          RETRIES = 5
+
+          # La pestaña se busca POR NOMBRE, no por posición: con sheets[0] una
+          # copia de respaldo arrastrada al primer puesto se habría publicado
+          # como si fuera el dato real.
+          tab_esperada = os.environ['TAB_ESPERADA']
+          meta = svc.spreadsheets().get(spreadsheetId=sheet_id).execute(num_retries=RETRIES)
+          titulos = [s['properties']['title'] for s in meta['sheets']]
+          if tab_esperada not in titulos:
+              print(f'::error::No existe la pestaña "{tab_esperada}" en el Sheet. '
+                    f'Pestañas encontradas: {titulos}. Si se ha renombrado a propósito, '
+                    f'actualizar TAB_ESPERADA en este workflow.')
+              sys.exit(1)
+          tab = tab_esperada
           # Rango = pestaña entera (todas las columnas). NO acotar a A:R, porque
           # columnas nuevas como "Entidades RECEX" (col 19+) quedarían fuera.
           res = svc.spreadsheets().values().get(
-              spreadsheetId=sheet_id, range=f"'{tab}'").execute()
+              spreadsheetId=sheet_id, range=f"'{tab}'").execute(num_retries=RETRIES)
           rows = res.get('values', [])
           if not rows:
               print('::error::El Sheet está vacío.')
@@ -71,6 +110,21 @@ jobs:
 
           header = [h.strip() for h in rows[0]]
           idx = {name: i for i, name in enumerate(header)}
+
+          # Sin estas columnas el script no vacía el campo: se planta. Antes,
+          # renombrar "Latitud" en el Sheet dejaba las 234 entidades sin
+          # coordenadas y el run terminaba en verde.
+          REQUERIDAS = {'ID', 'Nombre', 'Latitud', 'Longitud', 'Municipio', 'Isla'}
+          faltan = REQUERIDAS - set(header)
+          if faltan:
+              print(f'::error::Faltan columnas obligatorias en el Sheet: {sorted(faltan)}. '
+                    f'Cabeceras leídas: {header}')
+              sys.exit(1)
+          repetidas = sorted({h for h in header if h and header.count(h) > 1})
+          if repetidas:
+              print(f'::error::Cabeceras duplicadas en el Sheet: {repetidas}. '
+                    f'Con nombres repetidos no se puede saber qué columna es cuál.')
+              sys.exit(1)
 
           def cell(r, name):
               i = idx.get(name)
@@ -178,10 +232,36 @@ jobs:
               print('::error::Ninguna fila con coordenadas válidas — no se sobrescribe el geojson.')
               sys.exit(1)
 
+          # Guardia de volumen: "cero entidades" no es la única forma de perder
+          # datos. Un filtro puesto en el Sheet, una lectura parcial o unas
+          # filas cortadas dan un número plausible pero mutilado, y como main se
+          # publica directo en Pages el mapa quedaría medio vacío sin aviso.
+          anterior = 0
+          try:
+              with open('entities.geojson', encoding='utf-8') as fh:
+                  anterior = len(json.load(fh).get('features', []))
+          except (OSError, ValueError):
+              anterior = 0  # primera ejecución o fichero ilegible: no hay con qué comparar
+          if anterior:
+              caida_pct = (anterior - len(features)) * 100.0 / anterior
+              umbral = float(os.environ.get('CAIDA_MAXIMA_PCT', '5'))
+              if caida_pct > umbral:
+                  print(f'::error::El Sheet devuelve {len(features)} entidades frente a las '
+                        f'{anterior} publicadas ({caida_pct:.1f} % menos, umbral {umbral} %). '
+                        f'No se sobrescribe el geojson. Si la bajada es intencionada, relanzar '
+                        f'el workflow a mano subiendo CAIDA_MAXIMA_PCT.')
+                  for name in skipped:
+                      print(f'::error::Fila descartada: {name}')
+                  sys.exit(1)
+
           fc = {'type': 'FeatureCollection', 'features': features}
           with open('entities.geojson', 'w', encoding='utf-8') as fh:
-              json.dump(fc, fh, ensure_ascii=False, separators=(', ', ': '))
-          print(f'{len(features)} entidades escritas, {len(skipped)} descartadas por coords.')
+              # indent=1: en una sola línea el diff de cada sync era ilegible y
+              # una pérdida masiva de datos no se veía al revisar el commit.
+              json.dump(fc, fh, ensure_ascii=False, indent=1)
+              fh.write('\n')
+          print(f'{len(features)} entidades escritas ({anterior} antes), '
+                f'{len(skipped)} descartadas por coords.')
           for name in skipped:
               print(f'::warning::Fila descartada (sin coordenadas válidas en Canarias): {name}')
 
@@ -190,7 +270,7 @@ jobs:
       # municipio... El resumen sale en la página del run para que el equipo
       # vea qué corregir en el Sheet.
       - name: Informe de calidad de datos
-        if: always()
+        if: success()
         run: |
           if [ -f entities.geojson ]; then
             python3 scripts/geo_checks.py entities.geojson --summary >> "$GITHUB_STEP_SUMMARY"
@@ -200,11 +280,18 @@ jobs:
         run: |
           if git diff --quiet entities.geojson; then
             echo "Sin cambios en entities.geojson."
-          else
-            git config user.name "Diego Alegil"
-            git config user.email "diegoalegil@users.noreply.github.com"
-            git add entities.geojson
-            git commit -m "Sync: actualizar entities.geojson desde el Sheet ($(date -u +%Y-%m-%dT%H:%MZ))"
-            git push
-            echo "entities.geojson actualizado y commiteado."
+            exit 0
           fi
+          git config user.name "Diego Alegil"
+          git config user.email "diegoalegil@users.noreply.github.com"
+          git add entities.geojson
+          git commit -m "Sync: actualizar entities.geojson desde el Sheet ($(date -u +%Y-%m-%dT%H:%MZ))"
+          # Un push humano durante el run dejaba la rama desfasada y el push
+          # seco fallaba, perdiendo el sync de esa hora. Se reintenta una vez
+          # tras traer lo que haya entrado mientras tanto.
+          if ! git push; then
+            echo "Push rechazado (la rama avanzó durante el run); reintentando sobre lo nuevo."
+            git pull --rebase --autostash origin main
+            git push
+          fi
+          echo "entities.geojson actualizado y commiteado."
