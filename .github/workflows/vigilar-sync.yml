@@ -20,8 +20,8 @@ name: Vigilar que el sync sigue vivo
 
 on:
   schedule:
-    # Cada día a las 07:10 UTC, poco después del sync de las 07:00.
-    - cron: '10 7 * * *'
+    # Cada día a las 07:41 UTC, poco después del sync de las 07:17.
+    - cron: '41 7 * * *'
   workflow_dispatch:
 
 permissions:
@@ -37,9 +37,10 @@ jobs:
       - name: Comprobar que el sync corrió y terminó bien
         env:
           GH_TOKEN: ${{ github.token }}
-          # El sync es horario; damos margen de sobra para los retrasos
-          # habituales de los cron de GitHub en horas punta.
-          HORAS_MAXIMAS: '6'
+          # El sync es horario, pero GitHub se salta muchas ejecuciones
+          # programadas y hay huecos de hasta 15 h aunque todo funcione.
+          # Con 24 h solo avisa si el sync se ha parado de verdad.
+          HORAS_MAXIMAS: '24'
         shell: python {0}
         run: |
           import json, os, subprocess, sys
