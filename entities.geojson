@@ -2158,47 +2158,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -16.5805168773864,
-     28.117781527524
-    ]
-   },
-   "properties": {
-    "id": "40601c8b-fd11-44a5-9180-bbcf5d7e4318",
-    "name": "Asociación Sociocultural Romí Emprendedoras",
-    "sector": "Sector ciudadano",
-    "typology": "Asociación cultural",
-    "protagonist": "Ciudadanía",
-    "url": "",
-    "instagram": "",
-    "facebook": "https://www.facebook.com/Asociaci%C3%B3n-Socio-Cultural-Rom%C3%AD-Emprendedoras-1635707340039187/",
-    "twitter": "",
-    "address": "Calle Tinguaro, 2. Granadilla de Abona, Santa Cruz de Tenerife",
-    "municipality": "Granadilla de Abona",
-    "province": "Santa Cruz de Tenerife",
-    "phones": [
-     "643894557"
-    ],
-    "emails": [
-     "romiemprendedoras@gmail.com"
-    ],
-    "island": "Tenerife",
-    "logo": "7696bae1-d831-41bb-9d5f-690818e786bc",
-    "_filters": {
-     "Sector": "Sector ciudadano",
-     "Tipología": "Asociación cultural",
-     "Protagonista": "Ciudadanía",
-     "Isla": "Tenerife",
-     "Municipio": "Granadilla de Abona",
-     "Provincia": "Santa Cruz de Tenerife",
-     "Entidades RECEX": "No"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -15.4195601621101,
      28.0924408691731
     ]
@@ -6079,51 +6038,6 @@
      "Sector": "Sector ciudadano",
      "Tipología": "Departamento, facultad u organismo de Universidad pública",
      "Protagonista": "Recursos técnicos y profesionales",
-     "Isla": "Tenerife",
-     "Municipio": "San Cristóbal de La Laguna",
-     "Provincia": "Santa Cruz de Tenerife",
-     "Entidades RECEX": "No"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -16.2868892595146,
-     28.4678004925464
-    ]
-   },
-   "properties": {
-    "id": "406d0052-f9dc-44d6-9121-8c74bb4d5366",
-    "name": "Asociación Mujeres Gitanas Romí Camela Nakerar",
-    "sector": "Sector ciudadano",
-    "typology": "Asociación Formal de Mujeres",
-    "protagonist": "Ciudadanía",
-    "url": "https://www.romicamelanakerar.org/",
-    "instagram": "",
-    "facebook": "",
-    "twitter": "",
-    "address": "Calle Alonso de Castro, 16. San Cristóbal de La Laguna, Santa Cruz de Tenerife",
-    "municipality": "San Cristóbal de La Laguna",
-    "province": "Santa Cruz de Tenerife",
-    "phones": [
-     "677796187",
-     "622491364",
-     "642854421"
-    ],
-    "emails": [
-     "intervencionromi@gmail.com",
-     "pilarherediasantiago7@gmail.com",
-     "cai.kamira@gmail.com"
-    ],
-    "island": "Tenerife",
-    "logo": "36d7e2ea-f221-4300-b46f-6426dcb4108d",
-    "_filters": {
-     "Sector": "Sector ciudadano",
-     "Tipología": "Asociación Formal de Mujeres",
-     "Protagonista": "Ciudadanía",
      "Isla": "Tenerife",
      "Municipio": "San Cristóbal de La Laguna",
      "Provincia": "Santa Cruz de Tenerife",
