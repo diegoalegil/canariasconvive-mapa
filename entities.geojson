@@ -15,7 +15,7 @@
     "name": "Acciones Unidas",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "https://www.asociacionaccionesunidas.com/",
     "instagram": "https://www.instagram.com/accionesunidas.lanzarote/",
     "facebook": "https://www.facebook.com/accionesunidas.lanzarote/",
@@ -32,7 +32,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Lanzarote",
      "Municipio": "Arrecife",
      "Provincia": "Las Palmas",
@@ -134,9 +134,9 @@
    "properties": {
     "id": "936d1f58-ae1e-4374-86c9-6b151a6e01c0",
     "name": "Asociación LGBTIQA+ Diversas Canarias",
-    "sector": "Sector ciudadano",
-    "typology": "Plataforma ciudadana",
-    "protagonist": "Ciudadanía",
+    "sector": "Sector servicios sociales",
+    "typology": "Asociaciones LGTBI y Trans",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "https://diversascanarias.com/",
     "instagram": "https://www.instagram.com/diversaslgbti/?hl=es",
     "facebook": "",
@@ -155,9 +155,9 @@
     "island": "Tenerife",
     "logo": "7c65f9fb-f098-4b7a-962d-e4c74bfac4ce",
     "_filters": {
-     "Sector": "Sector ciudadano",
-     "Tipología": "Plataforma ciudadana",
-     "Protagonista": "Ciudadanía",
+     "Sector": "Sector servicios sociales",
+     "Tipología": "Asociaciones LGTBI y Trans",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Tenerife",
      "Municipio": "Puerto de la Cruz",
      "Provincia": "Santa Cruz de Tenerife",
@@ -220,7 +220,7 @@
     "name": "Fundación Alianza por la Solidaridad",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "",
     "instagram": "",
     "facebook": "",
@@ -239,7 +239,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Gran Canaria",
      "Municipio": "Las Palmas de Gran Canaria",
      "Provincia": "Las Palmas",
@@ -3438,7 +3438,7 @@
     "name": "Asociación social Rehoyando",
     "sector": "Sector servicios sociales",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "",
     "instagram": "https://www.instagram.com/asociacionrehoyando/",
     "facebook": "",
@@ -3457,7 +3457,7 @@
     "_filters": {
      "Sector": "Sector servicios sociales",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Gran Canaria",
      "Municipio": "Las Palmas de Gran Canaria",
      "Provincia": "Las Palmas",
@@ -5195,7 +5195,7 @@
     "name": "Asociación Oportunidades de Vida",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "https://www.asopvi.com/",
     "instagram": "https://www.instagram.com/asociacionoportunidadesdevida/",
     "facebook": "https://www.facebook.com/asociacionoportunidadesdevida",
@@ -5215,7 +5215,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Gran Canaria",
      "Municipio": "Las Palmas de Gran Canaria",
      "Provincia": "Las Palmas",
@@ -5319,7 +5319,7 @@
     "name": "Asociación Canaria de Cooperación Solidaridad Internacional",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "https://www.solidaridadcanarias.org/?fbclid=IwAR2pTVbttKpP0DJgTUgpnS1Bk2G-0ZT6_YdWHBbdaw6U7_gHIOUckbHqVmY",
     "instagram": "https://www.instagram.com/sicanarias/?hl=es",
     "facebook": "https://www.facebook.com/sicanarias/?ref=page_internal",
@@ -5338,7 +5338,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Tenerife",
      "Municipio": "Santa Cruz de Tenerife",
      "Provincia": "Santa Cruz de Tenerife",
@@ -6266,7 +6266,7 @@
     "name": "Asociación Canaria de mediadores/mediadoras interculturales Acamei",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "https://www.acamei.org/",
     "instagram": "",
     "facebook": "",
@@ -6286,7 +6286,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Gran Canaria",
      "Municipio": "Las Palmas de Gran Canaria",
      "Provincia": "Las Palmas",
@@ -6390,7 +6390,7 @@
     "name": "Asociación Social Proyecto Ikual",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "",
     "instagram": "",
     "facebook": "https://www.facebook.com/proyectoikual/",
@@ -6410,7 +6410,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Fuerteventura",
      "Municipio": "Puerto del Rosario",
      "Provincia": "Las Palmas",
@@ -6959,7 +6959,7 @@
     "name": "Asociación Solidaria de Corazón",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "https://asociacionsolidariadecorazon.com/contacto-2/",
     "instagram": "https://www.instagram.com/asocsolidariadecorazon/?hl=es",
     "facebook": "https://www.facebook.com/asocsolidariadecorazon",
@@ -6978,7 +6978,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Tenerife",
      "Municipio": "San Cristóbal de La Laguna",
      "Provincia": "Santa Cruz de Tenerife",
@@ -7000,7 +7000,7 @@
     "name": "Asociación Mamachama",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "https://mamachama.com/",
     "instagram": "https://www.instagram.com/mamachama__/",
     "facebook": "https://www.facebook.com/MamaChamaa",
@@ -7019,7 +7019,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Tenerife",
      "Municipio": "Arafo",
      "Provincia": "Santa Cruz de Tenerife",
@@ -7448,7 +7448,7 @@
     "name": "Asociación Puente Humano",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "https://puentehumano.blogspot.com/p/quienes-somos.html",
     "instagram": "",
     "facebook": "https://www.facebook.com/info.arroba.puentehumano.org",
@@ -7465,7 +7465,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Tenerife",
      "Municipio": "Santa Cruz de Tenerife",
      "Provincia": "Santa Cruz de Tenerife",
@@ -8190,7 +8190,7 @@
     "name": "Amnistía Internacional",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "https://www.es.amnesty.org/grupos/canarias/",
     "instagram": "",
     "facebook": "",
@@ -8209,7 +8209,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Tenerife",
      "Municipio": "Santa Cruz de Tenerife",
      "Provincia": "Santa Cruz de Tenerife",
@@ -8600,7 +8600,7 @@
     "name": "Asociación Asistencial ONG Sonrisas del Suroeste",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "",
     "instagram": "",
     "facebook": "https://www.facebook.com/Sonrisas-del-Suroeste-ONG-550656638415754/",
@@ -8620,7 +8620,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Tenerife",
      "Municipio": "Santa Cruz de Tenerife",
      "Provincia": "Santa Cruz de Tenerife",
@@ -9415,7 +9415,7 @@
     "name": "Fundación Canaria Main",
     "sector": "Sector ciudadano",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-    "protagonist": "Ciudadanía",
+    "protagonist": "Recursos técnicos y profesionales",
     "url": "https://fundacionmain.org/",
     "instagram": "",
     "facebook": "",
@@ -9435,7 +9435,7 @@
     "_filters": {
      "Sector": "Sector ciudadano",
      "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
-     "Protagonista": "Ciudadanía",
+     "Protagonista": "Recursos técnicos y profesionales",
      "Isla": "Gran Canaria",
      "Municipio": "Las Palmas de Gran Canaria",
      "Provincia": "Las Palmas",
@@ -9481,6 +9481,1462 @@
      "Municipio": "Agaete",
      "Provincia": "Las Palmas",
      "Entidades RECEX": "Sí"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.2518236,
+     28.4656669
+    ]
+   },
+   "properties": {
+    "id": "b94ab60d-1306-48c4-86bd-1ade5d3615e4",
+    "name": "Federación de Asociaciones de Mujeres Arena y Laurisilva",
+    "sector": "Sector servicios sociales",
+    "typology": "Asociación Formal de Mujeres",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle Miraflores, 8  piso 5 dcha Santa Cruz de Tenerife, 38003",
+    "municipality": "Santa Cruz de Tenerife",
+    "province": "Las Palmas",
+    "phones": [
+     "922 888 514 / 627 030 407"
+    ],
+    "emails": [
+     "coordinacion@arenaylaurisilva.org"
+    ],
+    "island": "Fuerteventura",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector servicios sociales",
+     "Tipología": "Asociación Formal de Mujeres",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "Fuerteventura",
+     "Municipio": "Santa Cruz de Tenerife",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.860299,
+     28.4970877
+    ]
+   },
+   "properties": {
+    "id": "ceba6fb5-3e61-450f-adbd-da96f8c473c1",
+    "name": "Federación de Asociaciones de Mujeres Arena y Laurisilva",
+    "sector": "Sector servicios sociales",
+    "typology": "Asociación Formal de Mujeres",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle Fernández Castañeyra, 20, 35600",
+    "municipality": "Puerto del Rosario",
+    "province": "Las Palmas",
+    "phones": [
+     "928040086 / 673847887"
+    ],
+    "emails": [
+     "mujeresftv@arenaylaurisilva.org"
+    ],
+    "island": "Fuerteventura",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector servicios sociales",
+     "Tipología": "Asociación Formal de Mujeres",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "Fuerteventura",
+     "Municipio": "Puerto del Rosario",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.3188128,
+     28.4852205
+    ]
+   },
+   "properties": {
+    "id": "729ebce6-9b24-4773-9cb6-e32628ca8624",
+    "name": "Asociación Dominicana Hermanas Mirabal",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación formal de personas migradas",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Ave Pablo Iglesias Bloque 48, 38203",
+    "municipality": "San Cristóbal de La Laguna",
+    "province": "Las Palmas",
+    "phones": [
+     "672909732"
+    ],
+    "emails": [
+     "asociaciondominicanahm@gmail.com"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación formal de personas migradas",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Gran Canaria",
+     "Municipio": "San Cristóbal de La Laguna",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.41663,
+     28.10776
+    ]
+   },
+   "properties": {
+    "id": "2eaf7cb5-5031-418e-b108-55004130dd9f",
+    "name": "Comunidad Bahá'í de Canarias",
+    "sector": "Sector ciudadano",
+    "typology": "Entidad o asociación religiosa",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Francisco Gourie 111, 35202",
+    "municipality": "Las Palmas de Gran Canaria",
+    "province": "Las Palmas",
+    "phones": [
+     "609377404"
+    ],
+    "emails": [
+     "info@bahai-canarias.es"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Entidad o asociación religiosa",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Gran Canaria",
+     "Municipio": "Las Palmas de Gran Canaria",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4111847,
+     28.0250121
+    ]
+   },
+   "properties": {
+    "id": "a167bc11-09fb-4bf7-9628-42914d107e96",
+    "name": "Asociación Educativa Educom Canarias",
+    "sector": "",
+    "typology": "",
+    "protagonist": "",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle Lomo Las Brujas 1, Local 23, 35220",
+    "municipality": "Telde",
+    "province": "Las Palmas",
+    "phones": [
+     "609345650"
+    ],
+    "emails": [
+     "info@educomcanarias.es"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Isla": "Gran Canaria",
+     "Municipio": "Telde",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4373094,
+     28.1190074
+    ]
+   },
+   "properties": {
+    "id": "85f78cea-fed0-4329-8d9a-a6f4d57dfa4d",
+    "name": "Fundación ECCA SOCIAL",
+    "sector": "Sector servicios sociales",
+    "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Avda Escaleritas 58, Las Palmas de Gran Canaria, 35011",
+    "municipality": "Las Palmas de Gran Canaria",
+    "province": "Las Palmas",
+    "phones": [
+     "#ERROR!"
+    ],
+    "emails": [
+     "info@eccasocial.org"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector servicios sociales",
+     "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "Gran Canaria",
+     "Municipio": "Las Palmas de Gran Canaria",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.2984769,
+     28.4395401
+    ]
+   },
+   "properties": {
+    "id": "c086fdb9-0264-4676-97ee-9b80a5a6caed",
+    "name": "Comunidad Bahá'í de La Laguna",
+    "sector": "Sector ciudadano",
+    "typology": "Entidad o asociación religiosa",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle Las Majadas n°13 San Matías. Instituto Bahá'í de Capacitación y Desarrollo Comunitario, 38108",
+    "municipality": "San Cristóbal de La Laguna",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [],
+    "emails": [
+     "lalaguna@bahai-canarias.es"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Entidad o asociación religiosa",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Tenerife",
+     "Municipio": "San Cristóbal de La Laguna",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.2732481,
+     28.4653247
+    ]
+   },
+   "properties": {
+    "id": "8473ed59-3587-43c9-ba0b-c2c91b145d1e",
+    "name": "Danzarte Canarias",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación cultural",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle Juan Rumeu García, 28. Santa Cruz de Tenerife, Santa Cruz de Tenerife, 38008",
+    "municipality": "Santa Cruz de Tenerife",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "654930134"
+    ],
+    "emails": [
+     "danzartecanarias@gmail.com"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación cultural",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Tenerife",
+     "Municipio": "Santa Cruz de Tenerife",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.5623047,
+     28.963259
+    ]
+   },
+   "properties": {
+    "id": "6b59edb6-d174-454f-8646-169f15da19e6",
+    "name": "Asociación Ciclón del Atlántico",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación cultural",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle, Timple,26, 35500",
+    "municipality": "Arrecife",
+    "province": "Las Palmas",
+    "phones": [],
+    "emails": [
+     "gpecan16@gmail.com"
+    ],
+    "island": "Lanzarote",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación cultural",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Lanzarote",
+     "Municipio": "Arrecife",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.2405592,
+     28.0629106
+    ]
+   },
+   "properties": {
+    "id": "bd71445e-d9bc-458f-a2f2-f0071ce2011f",
+    "name": "Asociación de Moda Senegal Canarias Matices",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación formal de personas migradas",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "C/ Cruz de Maria sn, 38812",
+    "municipality": "Alajeró",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "676621880"
+    ],
+    "emails": [
+     "asoc.matices@gmail.com"
+    ],
+    "island": "La Gomera",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación formal de personas migradas",
+     "Protagonista": "Ciudadanía",
+     "Isla": "La Gomera",
+     "Municipio": "Alajeró",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.2549401,
+     28.4648595
+    ]
+   },
+   "properties": {
+    "id": "b69688cd-6b6f-4770-890b-f00ec4a6dcb4",
+    "name": "Asociación mentorDay",
+    "sector": "Sector ciudadano",
+    "typology": "Empresa",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Edificio Torres de Cristal, C/ Aguere nº 9, local 1, 38005, Santa Cruz de Tenerife, 38005",
+    "municipality": "Su cobertura no es municipal",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "646 82 16 40"
+    ],
+    "emails": [
+     "mentorday@mentorday.es"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Empresa",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Tenerife",
+     "Municipio": "Su cobertura no es municipal",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.109993,
+     28.0908495
+    ]
+   },
+   "properties": {
+    "id": "ce490b66-b7ce-47d4-af69-a5c30666acfd",
+    "name": "ASOCIACION DE MUJERES GARA",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación Formal de Mujeres",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Plaza de La Constitución, 8 1ºD, 38800",
+    "municipality": "San Sebastián de La Gomera",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "922141099"
+    ],
+    "emails": [
+     "centro@asociaciongara.org"
+    ],
+    "island": "La Gomera",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación Formal de Mujeres",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "La Gomera",
+     "Municipio": "San Sebastián de La Gomera",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.9139532,
+     28.6585568
+    ]
+   },
+   "properties": {
+    "id": "3870ca80-e9a3-45a5-9022-b5ec91078be4",
+    "name": "ASOCUBA (ASOCIACION DE CUBANOS EN LA PALMA)",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación formal de personas migradas",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "CALLE DOCTOR FLEMING 17 (LOCAL CENTRO), 38760",
+    "municipality": "Los Llanos de Aridane",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "610873252"
+    ],
+    "emails": [
+     "asocubalp@gmail.com"
+    ],
+    "island": "La Palma",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación formal de personas migradas",
+     "Protagonista": "Ciudadanía",
+     "Isla": "La Palma",
+     "Municipio": "Los Llanos de Aridane",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.5645732,
+     29.115501
+    ]
+   },
+   "properties": {
+    "id": "e59e2740-ca3a-45c5-8bdd-1dec0ba7e4ea",
+    "name": "ASOCIACIÓN CULTURAL Y DEPORTIVA APORTA",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación cultural",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "C/Foque Nº4 - Caleta de Famara, 35558",
+    "municipality": "Teguise",
+    "province": "Las Palmas",
+    "phones": [
+     "629953158"
+    ],
+    "emails": [
+     "aportasiempre@gmail.com"
+    ],
+    "island": "Lanzarote",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación cultural",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Lanzarote",
+     "Municipio": "Teguise",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.7181869,
+     28.3666205
+    ]
+   },
+   "properties": {
+    "id": "9fc39765-47dc-4603-a700-1e233c46df19",
+    "name": "ASOCIACION PARA LA PARTICIPACION E INTEGRACION SOCIAL FACTORIA SOCIAL",
+    "sector": "Sector servicios sociales",
+    "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "CALLE JOSE ANTONIO GONZÁLEZ MESA . EDIFICIO LA MANCHA, 38430",
+    "municipality": "Icod de los Vinos",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "922008206"
+    ],
+    "emails": [
+     "info@factoriasocial.org"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector servicios sociales",
+     "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "Tenerife",
+     "Municipio": "Icod de los Vinos",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4302995,
+     28.1304434
+    ]
+   },
+   "properties": {
+    "id": "d0f6b04d-3dc3-479f-ade1-0cadeda2a602",
+    "name": "Asociación Solidaria Infinity",
+    "sector": "",
+    "typology": "",
+    "protagonist": "",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "C/Alfredo Calderón, 7, 35006",
+    "municipality": "Las Palmas de Gran Canaria",
+    "province": "Las Palmas",
+    "phones": [
+     "617030947"
+    ],
+    "emails": [
+     "hola@asinfinity.org"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Isla": "Gran Canaria",
+     "Municipio": "Las Palmas de Gran Canaria",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.2482099,
+     28.4686711
+    ]
+   },
+   "properties": {
+    "id": "e4eee6fa-4ad3-4a03-9677-571b8a725462",
+    "name": "COLEGIO DE CIENCIAS POLÍTICAS Y SOCIOLOGÍA DE CANARIAS",
+    "sector": "",
+    "typology": "",
+    "protagonist": "",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle Emilio Calzadilla, 1, 2o izda, 38002 Santa Cruz de Tenerife, 38002",
+    "municipality": "Santa Cruz de Tenerife",
+    "province": "Las Palmas",
+    "phones": [
+     "617517683"
+    ],
+    "emails": [
+     "colegiocanarias@colpolsoc.org"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Isla": "Gran Canaria",
+     "Municipio": "Santa Cruz de Tenerife",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.319284,
+     28.4831875
+    ]
+   },
+   "properties": {
+    "id": "09abf170-e61f-4949-82f2-1a0027517c0f",
+    "name": "Asociación Bienestar Ambiental \"ABIA\"",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación o Grupo ecologista",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "C/Henry Dunant S/N, 38203",
+    "municipality": "San Cristóbal de La Laguna",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "628851985 - 922634378"
+    ],
+    "emails": [
+     "asobienestar@gmail.com"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación o Grupo ecologista",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Tenerife",
+     "Municipio": "San Cristóbal de La Laguna",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.3217053,
+     28.4915565
+    ]
+   },
+   "properties": {
+    "id": "bfb9f415-c565-44a1-a5a2-efbaf9f0ba4f",
+    "name": "Asociación Cultural y Recreativa Jaral de Anaga",
+    "sector": "",
+    "typology": "",
+    "protagonist": "",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle El Pozo 12, 38201",
+    "municipality": "San Cristóbal de La Laguna",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "683477587"
+    ],
+    "emails": [
+     "jaraldeanaga@gmail.com"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Isla": "Tenerife",
+     "Municipio": "San Cristóbal de La Laguna",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4115519,
+     27.995727
+    ]
+   },
+   "properties": {
+    "id": "e6cb110e-c41c-4c18-8427-e8a74482401e",
+    "name": "Fundación Canaria CEPSOCIAL",
+    "sector": "Sector servicios sociales",
+    "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle Alfonso de Armas Ayala, 12 - Telde, 35200",
+    "municipality": "Telde",
+    "province": "Las Palmas",
+    "phones": [
+     "928 300 747"
+    ],
+    "emails": [
+     "directorfincaventura@gmail.com"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector servicios sociales",
+     "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "Gran Canaria",
+     "Municipio": "Telde",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4605282,
+     28.0591381
+    ]
+   },
+   "properties": {
+    "id": "2a770dc7-65b4-4abb-a64a-60db03629e4f",
+    "name": "ASOCIACION THE MONKEY GIRL ONG PARA LA AYUDA EN GAMBIA",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación formal de personas migradas",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Camino viejo La Calzada nº 5a, 35017",
+    "municipality": "Las Palmas de Gran Canaria",
+    "province": "Las Palmas",
+    "phones": [
+     "639328816---646887511"
+    ],
+    "emails": [
+     "angelesmantecon1@gmail.com"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación formal de personas migradas",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Gran Canaria",
+     "Municipio": "Las Palmas de Gran Canaria",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4284143,
+     27.8614488
+    ]
+   },
+   "properties": {
+    "id": "1d8ae968-3d8c-419d-9f88-afa30ac09209",
+    "name": "Asociación Benéfica Canoa Solidaria",
+    "sector": "Sector servicios sociales",
+    "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "https://canoasolidaria.org/es/Pagina-de-inicio/",
+    "instagram": "https://www.instagram.com/canoasolidaria/",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle Acebuche, 60, 35110",
+    "municipality": "Santa Lucía de Tirajana",
+    "province": "Las Palmas",
+    "phones": [
+     "691991350"
+    ],
+    "emails": [
+     "j.ramirez@canoasolidaria.org"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector servicios sociales",
+     "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "Gran Canaria",
+     "Municipio": "Santa Lucía de Tirajana",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "Sí"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4373226,
+     28.1192055
+    ]
+   },
+   "properties": {
+    "id": "501e2ee2-a3d2-4530-a7c5-4b78e0719082",
+    "name": "Radio Ecca, Fundación Canaria (ecca.edu)",
+    "sector": "Sector ciudadano",
+    "typology": "Centro de Educación de Adultos",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Avda. de Escaleritas, 64 - 1º, 35011",
+    "municipality": "Las Palmas de Gran Canaria",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "922231911 / 928930058"
+    ],
+    "emails": [
+     "info@ecca.edu.es"
+    ],
+    "island": "El Hierro",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Centro de Educación de Adultos",
+     "Protagonista": "Ciudadanía",
+     "Isla": "El Hierro",
+     "Municipio": "Las Palmas de Gran Canaria",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4159354,
+     28.1070396
+    ]
+   },
+   "properties": {
+    "id": "5deb81a9-3c2c-466c-9e82-9a51aa14a7fc",
+    "name": "Fundación Canaria Farrah para la Cooperación y el Desarrollo Sostenible",
+    "sector": "Sector servicios sociales",
+    "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "C/ Francisco Gourié, 34-36, local 5, 35002",
+    "municipality": "Las Palmas de Gran Canaria",
+    "province": "Las Palmas",
+    "phones": [
+     "680 65 76 20"
+    ],
+    "emails": [
+     "farrah@fundacionfarrah.org"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector servicios sociales",
+     "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "Gran Canaria",
+     "Municipio": "Las Palmas de Gran Canaria",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.2906071,
+     28.4626727
+    ]
+   },
+   "properties": {
+    "id": "70e03fb9-2f77-4d35-bfdf-4f95397f327b",
+    "name": "Asociación Asociación de la Familia Canaria (AFAMCA) - Tenerife",
+    "sector": "Sector servicios sociales",
+    "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Carretera La Cuesta-Taco, 4, planta 3, puerta 1. 38320, San Cristóbal de La Laguna. Santa Cruz de Tenerife, 38320",
+    "municipality": "San Cristóbal de La Laguna",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "624198354"
+    ],
+    "emails": [
+     "G76805274"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector servicios sociales",
+     "Tipología": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "Tenerife",
+     "Municipio": "San Cristóbal de La Laguna",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.2528771,
+     28.4628368
+    ]
+   },
+   "properties": {
+    "id": "14541694-44f0-407f-9660-821000cf04da",
+    "name": "ASOCIACIÓN IN GÉNERO",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación Formal de Mujeres",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle Rafael Hardisson Spou 16, oficina 7, 38005",
+    "municipality": "Santa Cruz de Tenerife",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "634 93 27 40"
+    ],
+    "emails": [
+     "canarias@ingenero.es"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación Formal de Mujeres",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "Tenerife",
+     "Municipio": "Santa Cruz de Tenerife",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.3164279,
+     28.4899553
+    ]
+   },
+   "properties": {
+    "id": "0320aa30-a1f6-4f58-be79-792c461003f6",
+    "name": "Asociación de vecinos y vecinas la Montaña",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación vecinal",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle San Agustín sin número centro ciudadano de San Matías Taco La Laguna tenerife, 38108",
+    "municipality": "San Cristóbal de La Laguna",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "666771092"
+    ],
+    "emails": [
+     "avlmsanmatias@gmail.com"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación vecinal",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Tenerife",
+     "Municipio": "San Cristóbal de La Laguna",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4138994,
+     28.0978353
+    ]
+   },
+   "properties": {
+    "id": "125cfa09-bdf8-4c35-b95e-0e6bce9b7511",
+    "name": "Asociación Sociocultural El Cántaro",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación cultural",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle Padre José de Sosa 24, 35001",
+    "municipality": "Las Palmas de Gran Canaria",
+    "province": "Las Palmas",
+    "phones": [
+     "603193084"
+    ],
+    "emails": [
+     "info@elcantaro.eu"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación cultural",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Gran Canaria",
+     "Municipio": "Las Palmas de Gran Canaria",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.6030136,
+     28.9680215
+    ]
+   },
+   "properties": {
+    "id": "4101651d-14f0-4d4f-a624-65e7794c7b8b",
+    "name": "Asociación para el desarrollo de la permacultura Perma Terra",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación o Grupo ecologista",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle La Pared 8, 35559",
+    "municipality": "San Bartolomé",
+    "province": "Las Palmas",
+    "phones": [
+     "620444019"
+    ],
+    "emails": [
+     "permaterralanzarote@gmail.com"
+    ],
+    "island": "Lanzarote",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación o Grupo ecologista",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Lanzarote",
+     "Municipio": "San Bartolomé",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4138259,
+     28.0022899
+    ]
+   },
+   "properties": {
+    "id": "b5e15334-7596-479c-b07d-c8d539d57340",
+    "name": "ASOCIACIÓN IN GÉNERO",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación Formal de Mujeres",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "C/Profesor Francisco Cruz, 3, 35200",
+    "municipality": "Telde",
+    "province": "Las Palmas",
+    "phones": [
+     "622534620"
+    ],
+    "emails": [
+     "canarias@ingenero.es"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación Formal de Mujeres",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "Gran Canaria",
+     "Municipio": "Telde",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4428651,
+     28.1318886
+    ]
+   },
+   "properties": {
+    "id": "b2c899b1-e314-4d75-a6ab-91b36d2a551f",
+    "name": "Asociación Cultural Orquesta Clásica Béla Bartók - Barrios Orquestados",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación cultural",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle California 17, 5B, 35010",
+    "municipality": "Las Palmas de Gran Canaria",
+    "province": "Las Palmas",
+    "phones": [
+     "613031162"
+    ],
+    "emails": [
+     "barriosorquestados@gmail.com"
+    ],
+    "island": "Fuerteventura",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación cultural",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Fuerteventura",
+     "Municipio": "Las Palmas de Gran Canaria",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.7106882,
+     28.3739622
+    ]
+   },
+   "properties": {
+    "id": "d1e22c1f-563d-471f-9c68-85e11dca720d",
+    "name": "Asocación Afedes",
+    "sector": "",
+    "typology": "",
+    "protagonist": "",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "C/ Antonio Pérez Díaz, 11, 38430",
+    "municipality": "Icod de los Vinos",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "922815921"
+    ],
+    "emails": [
+     "informacion@afedes.org"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Isla": "Tenerife",
+     "Municipio": "Icod de los Vinos",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -15.4137945,
+     28.105757
+    ]
+   },
+   "properties": {
+    "id": "db844ef6-ef3b-4cee-adbd-968a36240972",
+    "name": "Tercer Espacio",
+    "sector": "Sector ciudadano",
+    "typology": "Empresa",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Avenida Rafael Cabrera 10, 35002",
+    "municipality": "Las Palmas de Gran Canaria",
+    "province": "Las Palmas",
+    "phones": [
+     "638899979"
+    ],
+    "emails": [
+     "contacto@tercer-espacio.com"
+    ],
+    "island": "Gran Canaria",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Empresa",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Gran Canaria",
+     "Municipio": "Las Palmas de Gran Canaria",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -13.6308779,
+     29.0107616
+    ]
+   },
+   "properties": {
+    "id": "d268688e-6c84-4a09-8ab5-2935762185ef",
+    "name": "Asociacion Tempoko",
+    "sector": "Sector ciudadano",
+    "typology": "Asociación cultural",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "C/ EL Parral nº 10, El Islote San Bartolome -Lanzarotee, 35550",
+    "municipality": "San Bartolomé",
+    "province": "Las Palmas",
+    "phones": [
+     "646373787"
+    ],
+    "emails": [
+     "tempoko.canarias@gmail.com"
+    ],
+    "island": "Lanzarote",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Tipología": "Asociación cultural",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Lanzarote",
+     "Municipio": "San Bartolomé",
+     "Provincia": "Las Palmas",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.5207004,
+     28.3921607
+    ]
+   },
+   "properties": {
+    "id": "12f27436-6c05-43ea-ad0f-46f5445fe850",
+    "name": "Asociación LGBTIQA* Diversas.",
+    "sector": "Sector servicios sociales",
+    "typology": "Asociaciones LGTBI y Trans",
+    "protagonist": "Recursos técnicos y profesionales",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Avenida Emilio Luque Moreno, 34 – 38300 La Orotava, Tenerife, 38300",
+    "municipality": "La Orotava",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "623424348"
+    ],
+    "emails": [
+     "diversas@felgtbi.org"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector servicios sociales",
+     "Tipología": "Asociaciones LGTBI y Trans",
+     "Protagonista": "Recursos técnicos y profesionales",
+     "Isla": "Tenerife",
+     "Municipio": "La Orotava",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -16.2436805,
+     28.4798418
+    ]
+   },
+   "properties": {
+    "id": "1dd8cee2-a47a-41aa-ae9e-ad6ca7f9ba15",
+    "name": "Asociación Intercultural Christophorus Columbus",
+    "sector": "Sector ciudadano",
+    "typology": "",
+    "protagonist": "Ciudadanía",
+    "url": "",
+    "instagram": "",
+    "facebook": "",
+    "twitter": "",
+    "address": "Calle José Zárate y Penichet, 5, 38001",
+    "municipality": "Santa Cruz de Tenerife",
+    "province": "Santa Cruz de Tenerife",
+    "phones": [
+     "(0039)3382997232"
+    ],
+    "emails": [
+     "columbusintercultural@gmail.com"
+    ],
+    "island": "Tenerife",
+    "logo": "",
+    "_filters": {
+     "Sector": "Sector ciudadano",
+     "Protagonista": "Ciudadanía",
+     "Isla": "Tenerife",
+     "Municipio": "Santa Cruz de Tenerife",
+     "Provincia": "Santa Cruz de Tenerife",
+     "Entidades RECEX": "No"
     }
    }
   }
