@@ -39,6 +39,7 @@ Formulario de alta  →  Hoja oficial "Canarias Convive" (Google Sheets)
 - El equipo aprueba las entidades en la hoja oficial.
 - Una **GitHub Action** (`.github/workflows/sync-sheet.yml`) lee la hoja **cada hora** y regenera `entities.geojson`.
 - El mapa carga ese archivo → cualquier **alta, cambio o baja** en la hoja se ve en el mapa en **menos de una hora**, sin tocar nada.
+- Los **logos** se sueltan en una carpeta de Drive con el nombre de la entidad. La misma Action los empareja, los convierte y los publica (`scripts/logos.py`); en [`logos.html`](https://diegoalegil.github.io/canariasconvive-mapa/logos.html) se ve cuáles faltan.
 - Cada sync **valida las ubicaciones** (coordenadas dentro de Canarias y en tierra, isla y municipio coherentes con el punto) y publica el resultado en el resumen del run, para corregir el Sheet en cuanto un dato venga mal.
 
 ## Cómo está montado en la web
@@ -77,16 +78,22 @@ La página `canariasconvive.com/mapa-interactivo/` (WordPress, plantilla en blan
 ├── index.html            # Variante con CSS externo (styles.css)
 ├── styles.css            # Estilos de index.html
 ├── guia.html             # Guía del sistema de mapas
+├── logos.html            # Página del equipo: qué logos faltan y qué archivos no se reconocen
 ├── entities.geojson      # Datos (los regenera la Action desde la hoja oficial)
+├── logos.json            # Qué pasó con cada archivo de la carpeta de logos (lo escribe la Action)
+├── logos/                # Logos publicados, en PNG pequeño (los escribe la Action)
 ├── entities-raw.json     # Volcado inicial de referencia
 ├── scripts/
 │   ├── geo_checks.py             # Validación geográfica (la usa la Action en cada sync)
 │   ├── audit_geo.py              # Auditoría completa + informe de correcciones del Sheet
+│   ├── logos.py                  # Logos de la carpeta de Drive → logos/ (lo usa la Action en cada sync)
+│   ├── test_logos.py             # Sus pruebas, con un Drive de mentira
 │   └── canarias-municipios.geojson  # Límites municipales (ISTAC vía Opendatasoft, simplificados)
 ├── captura-mapa.webp     # Captura del visor en producción
 ├── captura-web.webp      # Captura de la página de agentes en canariasconvive.com
 └── .github/workflows/
-    └── sync-sheet.yml     # Sincronización horaria: hoja → entities.geojson
+    ├── sync-sheet.yml     # Sincronización horaria: hoja → entities.geojson, y logos
+    └── probar-logos.yml   # Pruebas de scripts/logos.py cuando cambia
 ```
 
 ## Correrlo en local

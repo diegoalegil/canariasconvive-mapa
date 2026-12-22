@@ -110,6 +110,8 @@ function normalize(s) {
 }
 
 const LOGO_BASE = 'https://api.canariasconvive.com/rest/uploaded/entities/';
+// Los logos de la carpeta de Drive se publican junto al geojson (scripts/logos.py).
+const LOGO_FILE_BASE = GEOJSON_URL.replace(/[^/]*$/, '');
 const STOPWORDS = new Set(['de','del','la','las','el','los','y','en','a','al','con','para','por','un','una']);
 
 function getInitials(name) {
@@ -121,27 +123,35 @@ function getInitials(name) {
 
 function buildLogoHTML(p) {
   const initials = escapeHTML(getInitials(p.name));
-  if (p.logo) {
+  const viejo = p.logo ? `${LOGO_BASE}${escapeHTML(p.logo)}.png` : '';
+  const src = p.logo_file ? LOGO_FILE_BASE + escapeHTML(p.logo_file) : viejo;
+  if (src) {
     // Sin onerror inline para permitir Content-Security-Policy estricta sin
     // 'unsafe-inline'. El fallback se cablea con addEventListener después de
     // insertar el HTML, vía attachLogoFallbacks().
-    return `<img class="logo-img" src="${LOGO_BASE}${escapeHTML(p.logo)}.png" loading="lazy" alt="" /><span class="logo-fallback" style="display:none;width:100%;height:100%;align-items:center;justify-content:center;">${initials}</span>`;
+    return `<img class="logo-img" src="${src}" data-viejo="${p.logo_file ? viejo : ''}" loading="lazy" alt="" /><span class="logo-fallback" style="display:none;width:100%;height:100%;align-items:center;justify-content:center;">${initials}</span>`;
   }
   return `<span>${initials}</span>`;
 }
 
-// Wire el fallback de logo (img → iniciales) a cada <img.logo-img> dentro de
-// `container`. Reemplaza al antiguo onerror inline, que bloquea CSP estricta.
+// Wire el fallback de logo (el de la carpeta → el antiguo → iniciales) a cada
+// <img.logo-img> dentro de `container`. Reemplaza al antiguo onerror inline,
+// que bloquea CSP estricta.
 function attachLogoFallbacks(container) {
   if (!container) return;
   container.querySelectorAll('img.logo-img').forEach(img => {
     img.addEventListener('error', () => {
+      if (img.dataset.viejo) {
+        img.src = img.dataset.viejo;
+        img.dataset.viejo = '';
+        return;
+      }
       const parent = img.parentNode;
       if (parent) parent.classList.add('no-logo');
       img.style.display = 'none';
       const fallback = img.nextElementSibling;
       if (fallback) fallback.style.display = 'flex';
-    }, { once: true });
+    });
   });
 }
 

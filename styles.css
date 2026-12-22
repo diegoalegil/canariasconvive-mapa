@@ -196,7 +196,7 @@ details.sector-filter[open] summary::before { transform: rotate(90deg); }
   margin-top: 4px;
 }
 
-.empty {
+.entity-list .empty {
   text-align: center; color: #5F6B68; padding: 36px 20px;
   font-size: 13px; font-style: italic;
 }

@@ -121,6 +121,7 @@
     <a href="#flujo">Cómo funciona</a>
     <a href="#alta">Dar de alta</a>
     <a href="#editar">Editar / quitar</a>
+    <a href="#logos">Poner un logo</a>
     <a href="#filtros">Filtros</a>
     <a href="#nuevo-mapa">Mapa nuevo</a>
     <a href="#tecnico">Para técnicos</a>
@@ -150,6 +151,7 @@
       <p>El sistema tiene varias piezas. Para no perderte, esto es qué es cada una y para qué sirve:</p>
       <div class="where">
         <div class="row"><div class="k">Carpeta «Mapas»</div><div class="v">En el Drive compartido. Contiene una hoja por proyecto. Es el punto de partida de todo.</div></div>
+        <div class="row"><div class="k">Carpeta «Logos del mapa»</div><div class="v">También en el Drive compartido, junto a las hojas. Ahí se sueltan los logos de las entidades de Canarias Convive.</div></div>
         <div class="row"><div class="k">Hoja oficial</div><div class="v">La lista de verdad de cada mapa (una por proyecto). Lo que está aquí es lo que sale en el mapa. <b>Se edita a mano.</b></div></div>
         <div class="row"><div class="k">Formulario</div><div class="v">Un Google Forms público donde las entidades piden aparecer en el mapa. Sus respuestas caen en la hoja de peticiones.</div></div>
         <div class="row"><div class="k">Hoja de peticiones</div><div class="v">Donde llegan las respuestas del formulario para <b>revisarlas</b> antes de publicarlas (la «sala de espera»).</div></div>
@@ -212,6 +214,24 @@
     </div>
   </details>
 
+  <details class="card" id="logos">
+    <summary><span class="ico">🖼️</span> Poner el logo de una entidad</summary>
+    <div class="body">
+      <p>No hay que tocar la hoja ni saberse ningún código. Se hace desde la carpeta <a href="https://drive.google.com/drive/folders/1HJpkTX0Dlscjuk-Y8C_tliTqFANdtlkv" target="_blank" rel="noopener"><b>«Logos del mapa»</b></a> del Drive (de momento, solo para Canarias Convive):</p>
+      <ol>
+        <li>Ponle a la imagen el <b>nombre de la entidad</b>, tal como sale en el mapa. Las mayúsculas y las tildes dan igual.</li>
+        <li>Suéltala en la carpeta. Vale PNG, JPG o WEBP, y no hace falta recortarla ni hacerla más pequeña.</li>
+        <li>En unas horas sale en el mapa.</li>
+      </ol>
+      <ul>
+        <li><b>Desde el móvil:</b> sube la imagen con el botón + de la carpeta. Luego toca los tres puntitos del archivo, elige «Cambiar nombre» y pon el de la entidad.</li>
+        <li><b>Cambiarlo:</b> sube el nuevo con el mismo nombre.</li>
+        <li><b>Quitarlo:</b> bórralo de la carpeta. Vuelve el logo que hubiera antes o, si no había, las iniciales.</li>
+      </ul>
+      <div class="callout tip">💡 En la <a href="logos.html"><b>página de los logos</b></a> está la lista de las que no tienen, con un botón para copiar el nombre, y los archivos que no se supo de quién son.</div>
+    </div>
+  </details>
+
   <details class="card" id="filtros">
     <summary><span class="ico">🎛️</span> Los filtros del mapa</summary>
     <div class="body">
@@ -254,6 +274,8 @@
         <li>Una <b>GitHub Action</b> (<code>.github/workflows/sync-sheet.yml</code>) se ejecuta cada hora (o a mano con «Run workflow»).</li>
         <li>Lee la hoja con una <b>cuenta de servicio</b> de Google; su clave va como <i>secret</i> en GitHub (<code>GCP_SA_KEY</code>), nunca en el código.</li>
         <li>Regenera <code>entities.geojson</code>; el mapa lo carga. Cada columna no bloqueada se vuelca como dimensión de filtro.</li>
+        <li>Después, <code>scripts/logos.py</code> lee la carpeta «Logos del mapa» con la misma cuenta, deja los logos en <code>logos/</code> y apunta en <code>logos.json</code> qué pasó con cada archivo. Si un nombre deja dudas, no publica el logo. Si Drive falla, se quedan los que había.</li>
+        <li>La columna <b>Logo ID</b> de la hoja es de los logos antiguos. Se sigue usando para las entidades que no tienen uno en la carpeta; no hace falta rellenarla.</li>
       </ul>
       <h3>Scripts de la hoja (Apps Script)</h3>
       <ul>
@@ -277,6 +299,8 @@
       <p>Casi siempre es por las <b>coordenadas</b>: si una fila no tiene Latitud/Longitud válidas, el motor la salta. Revisa que estén rellenas y bien.</p>
       <h3>Hice un cambio y no se ve</h3>
       <p>La actualización es <b>cada hora</b>. Espera un rato o, si tienes acceso a GitHub, lanza la sincronización a mano con «Run workflow».</p>
+      <h3>Subí un logo y no sale</h3>
+      <p>Tarda unas horas. Si al día siguiente sigue sin salir, míralo en la <a href="logos.html">página de los logos</a>: ahí pone qué le pasa a cada archivo y cómo se arregla.</p>
       <h3>Al promover dice «0 movidas»</h3>
       <p>Falta poner <b>Estado = «Aprobado»</b> en esa fila. Solo promueve las aprobadas.</p>
       <h3>Una dirección «no se pudo geocodificar»</h3>

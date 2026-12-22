@@ -4,6 +4,8 @@ name: Sync Sheet → entities.geojson
 # y regenera entities.geojson. Si hay cambios respecto a lo que está en git,
 # commitea. Así el Sheet es la fuente de verdad editable por humanos y el mapa
 # (que carga entities.geojson) refleja los cambios en la siguiente ejecución.
+# Después pone los logos que el equipo deja en la carpeta de Drive «Logos del
+# mapa» (scripts/logos.py).
 #
 # IMPORTANTE: main se publica tal cual en GitHub Pages, así que lo que este
 # workflow commitea entra en producción sin más filtro. Por eso el script se
@@ -42,10 +44,10 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Instalar dependencias de Google
+      - name: Instalar dependencias
         # Versiones fijas: una actualización silenciosa de estas librerías no
         # debe poder cambiar el contenido publicado sin que nadie lo decida.
-        run: pip install --quiet google-auth==2.62.0 google-api-python-client==2.201.0
+        run: pip install --quiet google-auth==2.62.0 google-api-python-client==2.201.0 pillow==13.0.0
 
       - name: Generar entities.geojson desde el Sheet
         env:
@@ -267,6 +269,20 @@ jobs:
           for name in skipped:
               print(f'::warning::Fila descartada (sin coordenadas válidas en Canarias): {name}')
 
+      # Logos de la carpeta de Drive. Va después de generar el geojson porque busca
+      # la entidad de cada archivo por su nombre. Si Drive falla no rompe el sync:
+      # avisa y vuelve a poner los que ya estaban publicados.
+      - name: Poner los logos de la carpeta de Drive
+        env:
+          GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
+          # Carpeta «Logos del mapa», en la misma unidad compartida que las hojas.
+          LOGOS_FOLDER_ID: '1HJpkTX0Dlscjuk-Y8C_tliTqFANdtlkv'
+          # Si desaparecen de golpe más logos que este porcentaje, se dejan como
+          # estaban: es más fácil un descuido que una limpieza. Si es a propósito,
+          # poner 100 y lanzar el workflow a mano.
+          BAJADA_MAXIMA_PCT: '50'
+        run: python3 scripts/logos.py entities.geojson
+
       # Validación geográfica (no bloquea el sync): coordenadas en el mar,
       # isla/municipio declarados que no coinciden con el punto, typos de
       # municipio... El resumen sale en la página del run para que el equipo
@@ -280,14 +296,17 @@ jobs:
 
       - name: Commitear si hay cambios
         run: |
-          if git diff --quiet entities.geojson; then
-            echo "Sin cambios en entities.geojson."
+          # git status y no git diff: un logo recién llegado es un archivo nuevo, y
+          # git diff no ve los que todavía no están en el repositorio.
+          if [ -z "$(git status --porcelain -- entities.geojson logos logos.json)" ]; then
+            echo "Sin cambios en los datos ni en los logos."
             exit 0
           fi
           git config user.name "Diego Alegil"
           git config user.email "diegoalegil@users.noreply.github.com"
-          git add entities.geojson
-          git commit -m "Sync: actualizar entities.geojson desde el Sheet ($(date -u +%Y-%m-%dT%H:%MZ))"
+          mkdir -p logos  # si se ha quedado sin ninguno, git add no encontraría la carpeta
+          git add -A -- entities.geojson logos logos.json
+          git commit -m "Sync: actualizar los datos del mapa desde el Sheet y la carpeta de logos ($(date -u +%Y-%m-%dT%H:%MZ))"
           # Un push humano durante el run dejaba la rama desfasada y el push
           # seco fallaba, perdiendo el sync de esa hora. Se reintenta una vez
           # tras traer lo que haya entrado mientras tanto.
@@ -296,4 +315,4 @@ jobs:
             git pull --rebase --autostash origin main
             git push
           fi
-          echo "entities.geojson actualizado y commiteado."
+          echo "Mapa actualizado y commiteado."

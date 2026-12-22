@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Logos del mapa · Canarias Convive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#0D4E47; --teal-2:#13635a; --ink:#283230; --muted:#5F6B68;
+    --line:#E6E9E8; --soft:#F5F7F6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:120px}
+  body{font-family:'Montserrat',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto;padding:0 22px}
+  a{color:var(--teal)}
+  :focus-visible{outline:3px solid #F55654;outline-offset:2px}
+  .hero :focus-visible{outline-color:#fff}
+
+  .hero{background:linear-gradient(160deg,var(--teal),var(--teal-2));color:#fff;padding:46px 0 38px}
+  .hero .eyebrow{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;opacity:.8}
+  .hero h1{font-size:30px;font-weight:800;letter-spacing:-.5px;margin:8px 0 10px}
+  .hero .lead{font-size:18px;font-weight:500;line-height:1.5;max-width:600px}
+  .hero .abrir{
+    display:inline-block;margin:24px 0 20px;padding:17px 30px;border-radius:10px;background:#fff;color:var(--teal);
+    font-size:17px;font-weight:700;text-decoration:none
+  }
+  .hero .abrir:hover{background:#E8F3F1}
+  .hero .notas{font-size:14px;opacity:.92;max-width:600px}
+  .hero .notas+.notas{margin-top:8px}
+
+  /* Buscador y atajos, siempre a mano: las listas son largas */
+  .barra{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);padding:14px 0 12px}
+  .search{
+    width:100%;padding:12px 16px 12px 44px;border:1px solid #7f918d;border-radius:10px;
+    font-family:inherit;font-size:16px;color:var(--ink);
+    background:#fff url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230D4E47' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='M11 11l3.5 3.5'/%3E%3C/svg%3E") no-repeat 16px center;
+    background-size:17px
+  }
+  .atajos{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px;font-size:14px}
+  .atajos a{font-weight:600}
+
+  section{padding:34px 0 0}
+  h2{font-size:21px;font-weight:800;color:var(--teal);letter-spacing:-.3px}
+  h2 .n{font-weight:500;color:var(--muted)}
+  section>p{font-size:15px;color:var(--muted);margin:4px 0 12px;max-width:640px}
+
+  ul{list-style:none}
+  .fila{display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+  .fila .txt{flex:1;min-width:0;overflow-wrap:anywhere}
+  .fila .nombre{font-size:15px;font-weight:600;line-height:1.4}
+  .fila .dato{font-size:13.5px;color:var(--muted);line-height:1.5}
+  .copiar{
+    flex:none;min-width:128px;padding:9px 12px;border:1px solid var(--teal);border-radius:8px;background:#fff;color:var(--teal);
+    font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer
+  }
+  .copiar:hover{background:var(--teal);color:#fff}
+  .copiar.hecho{background:var(--teal);color:#fff}
+
+  .mini{flex:none;width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:#fff;color:var(--muted);font-size:14px;font-weight:700}
+  .mini img{width:100%;height:100%;object-fit:contain}
+
+  .archivo{padding:16px 0;border-top:1px solid var(--line)}
+  .archivo .nombre{font-size:15px;font-weight:700;overflow-wrap:anywhere}
+  .archivo p{font-size:14.5px;margin-top:2px;overflow-wrap:anywhere}
+  .archivo .fila{padding:8px 0;border:none}
+  .archivo .fila .nombre{font-weight:500}
+
+  .vacio{padding:14px 0;font-size:14.5px;color:var(--muted)}
+  .vacio:empty{padding:0}
+
+  footer{background:var(--soft);border-top:1px solid var(--line);padding:26px 0;margin-top:44px;font-size:14.5px;color:var(--muted)}
+  footer p+p{margin-top:8px}
+
+  .solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  [hidden]{display:none !important}
+  @media (max-width:560px){
+    .hero{padding:34px 0 30px}
+    .hero .eyebrow{font-size:11px;letter-spacing:.7px}
+    .hero h1{font-size:26px}
+    .hero .lead{font-size:17px}
+    .hero .abrir{display:block;text-align:center}
+    .atajos{gap:4px 16px;font-size:13.5px}
+    .fila{gap:11px}
+    .copiar{min-width:0;padding:9px 10px}
+    main{min-height:100vh}  /* con pocos resultados, que queden igual por encima del teclado */
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Canarias Convive · Fundación General ULL</p>
+    <h1>Logos del mapa</h1>
+    <p class="lead">Ponle a la imagen el nombre de la entidad y suéltala en la carpeta. En unas horas sale sola en el mapa.</p>
+    <a class="abrir" href="https://drive.google.com/drive/folders/1HJpkTX0Dlscjuk-Y8C_tliTqFANdtlkv" target="_blank" rel="noopener">Abrir la carpeta de logos</a>
+    <p class="notas">Vale en PNG, JPG o WEBP. Para cambiar un logo, sube el nuevo con el mismo nombre. Para quitarlo, bórralo de la carpeta.</p>
+    <p class="notas">Desde el móvil, sube la imagen con el botón + de la carpeta. Luego toca los tres puntitos del archivo, elige «Cambiar nombre» y pega el de la entidad.</p>
+  </div>
+</header>
+
+<div class="barra">
+  <div class="wrap">
+    <label class="solo-lector" for="q">Buscar una entidad</label>
+    <input id="q" class="search" type="search" placeholder="Buscar entidad o municipio" autocomplete="off" spellcheck="false">
+    <nav class="atajos" aria-label="Listas" id="atajos"></nav>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="vacio" id="estado" role="status">Cargando las entidades…</p>
+
+  <section id="revisar" hidden>
+    <h2>Archivos por revisar <span class="n"></span></h2>
+    <p>Están en la carpeta, pero no salen en el mapa. El nombre se cambia en Drive, con clic derecho o en los tres puntitos del archivo.</p>
+    <ul></ul>
+  </section>
+
+  <section id="faltan" hidden>
+    <h2>Les falta el logo <span class="n"></span></h2>
+    <p>Copia el nombre y pónselo a la imagen, antes o después de subirla. Si la acabas de subir, tarda unas horas en salir de esta lista.</p>
+    <ul></ul>
+  </section>
+
+  <section id="tienen" hidden>
+    <h2>Ya tienen logo <span class="n"></span></h2>
+    <p>Se ven así en el mapa. Si alguno está viejo o se ve mal, sube otro con su nombre y se cambia.</p>
+    <ul></ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Los nombres de los archivos de la carpeta se ven en esta página, así que mejor que ahí solo haya logos.</p>
+    <p>El resto del mapa está explicado en la <a href="guia.html">guía</a>. Para cualquier cosa, escríbele a Diego.</p>
+  </div>
+</footer>
+<p class="solo-lector" role="status" id="aviso"></p>
+
+<script>
+(function(){
+  const LOGO_ANTIGUO = 'https://api.canariasconvive.com/rest/uploaded/entities/';
+  const $ = id => document.getElementById(id);
+
+  // Todo lo que viene de la hoja y de la carpeta entra como texto, nunca como HTML.
+  function nodo(etiqueta, clase, ...hijos){
+    const n = document.createElement(etiqueta);
+    if(clase) n.className = clase;
+    n.append(...hijos);
+    return n;
+  }
+
+  const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’‘´`ʼ]/g, '')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const unir = lista => new Intl.ListFormat('es', { type:'conjunction' }).format(lista);
+
+  // Windows no admite estos signos en el nombre de un archivo. El emparejado no
+  // los mira, así que se pueden quitar.
+  const paraArchivo = s => String(s).replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().replace(/\.+$/, '');
+
+  async function copiar(texto){
+    try{ await navigator.clipboard.writeText(texto); return true; }catch(e){ /* sin permiso: a la antigua */ }
+    const t = nodo('textarea', 'solo-lector');
+    t.value = texto;
+    document.body.append(t);
+    t.select();
+    const ok = document.execCommand('copy');
+    t.remove();
+    return ok;
+  }
+
+  function botonCopiar(nombre){
+    const b = nodo('button', 'copiar', 'Copiar nombre');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Copiar nombre: ' + nombre);
+    b.addEventListener('click', async () => {
+      const ok = await copiar(paraArchivo(nombre));
+      b.focus();
+      b.textContent = ok ? 'Copiado' : 'No se pudo';
+      b.classList.toggle('hecho', ok);
+      $('aviso').textContent = ok ? 'Nombre copiado' : 'No se pudo copiar el nombre';
+      clearTimeout(b.espera);
+      b.espera = setTimeout(() => { b.textContent = 'Copiar nombre'; b.classList.remove('hecho'); $('aviso').textContent = ''; }, 1800);
+    });
+    return b;
+  }
+
+  function fila(nombre, datos, delante){
+    const txt = nodo('div', 'txt', nodo('p', 'nombre', nombre));
+    datos.filter(Boolean).forEach(d => txt.append(nodo('p', 'dato', d)));
+    return nodo('li', 'fila', ...(delante ? [delante] : []), txt, botonCopiar(nombre));
+  }
+
+  // Las filas que se llaman igual van juntas: comparten logo.
+  function agrupar(features){
+    const grupos = new Map();
+    features.forEach(f => {
+      const p = f.properties || {};
+      const clave = norm(p.name);
+      if(!clave) return;
+      if(!grupos.has(clave)) grupos.set(clave, { nombre:p.name.trim(), filas:[] });
+      grupos.get(clave).filas.push(p);
+    });
+    return [...grupos.values()].map(g => {
+      g.sin = g.filas.filter(p => !p.logo_file && !p.logo).length;
+      g.sitios = [...new Set(g.filas.map(p => p.municipality || p.island).filter(Boolean))];
+      return g;
+    }).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+  }
+
+  function repetida(g){
+    const n = g.filas.length;
+    if(n < 2) return '';
+    const faltan = g.sin && g.sin < n ? ` y en ${g.sin === 1 ? 'una' : g.sin} no tiene logo` : '';
+    return `Sale ${n} veces en el mapa${faltan}. Con un solo archivo vale para todas.`;
+  }
+
+  // Lo mismo que hace el mapa: el logo de la carpeta, si no el antiguo, si no nada.
+  function miniatura(p, txt){
+    const caja = nodo('div', 'mini');
+    const img = nodo('img');
+    const fuentes = [p.logo_file, p.logo && LOGO_ANTIGUO + encodeURIComponent(p.logo) + '.png'].filter(Boolean);
+    img.alt = '';
+    img.loading = 'lazy';
+    img.addEventListener('error', () => {
+      if(fuentes.length){ img.src = fuentes.shift(); return; }
+      caja.replaceChildren('?');
+      txt.append(nodo('p', 'dato', 'La imagen no carga. Sube el logo a la carpeta y se arregla.'));
+    });
+    img.src = fuentes.shift();
+    caja.append(img);
+    return caja;
+  }
+
+  // Qué decir de cada archivo, según lo que apuntó scripts/logos.py.
+  const QUE_HACER = {
+    dudoso: a => a.opciones.length === 1
+      ? 'El nombre se queda corto. Si es esta entidad, cámbiaselo por el suyo y, si no, búscala arriba:'
+      : 'Puede ser de varias entidades. Cámbiale el nombre por el de la que sea y, si no está aquí, búscala arriba:',
+    desconocido: a => a.opciones.length
+      ? 'No hay ninguna entidad que se llame así. Si es alguna de estas, cámbiale el nombre y, si no, búscala arriba:'
+      : 'No hay ninguna entidad que se llame así. Búscala aquí arriba, copia su nombre y pónselo al archivo.',
+    formato: () => 'Este tipo de archivo no vale. Ábrelo, hazle una captura de pantalla al logo y sube la captura con el nombre de la entidad.',
+    ilegible: () => 'La imagen está dañada y no se abre. Descárgala otra vez y vuelve a subirla.',
+    grande: () => 'La imagen es demasiado grande. Hazle una captura de pantalla y sube la captura.',
+    blanca: () => 'El logo es blanco y sobre el fondo blanco del mapa no se vería. Busca la versión en color.',
+    vacia: () => 'La imagen está en blanco. Mira a ver si es el archivo que querías subir.',
+    repetido: a => `Hay otro archivo más nuevo de la misma entidad, «${a.gana}», y es el que sale. Este se puede borrar.`,
+    carpeta: () => 'Es una carpeta y lo que hay dentro no se mira. Saca los logos y déjalos sueltos.',
+    pendiente: () => 'No se ha podido descargar todavía. No hay que hacer nada, se vuelve a intentar solo.',
+    sin_id: () => 'El nombre está bien, pero en la hoja la entidad no tiene ID o lleva el mismo que otra. Díselo a Diego.'
+  };
+
+  function filaArchivo(a){
+    a = { ...a, opciones: Array.isArray(a.opciones) ? a.opciones : [] };
+    const decir = QUE_HACER[a.estado] || (() => 'No se ha podido usar este archivo.');
+    const li = nodo('li', 'archivo', nodo('p', 'nombre', a.nombre), nodo('p', '', decir(a)));
+    if(a.opciones.length) li.append(nodo('ul', '', ...a.opciones.map(o => fila(o, []))));
+    return li;
+  }
+
+  function pintar(features, archivos){
+    const grupos = agrupar(features);
+    const deArchivo = new Map(archivos.filter(a => a.estado === 'publicado').map(a => [norm(a.entidad), a.nombre]));
+    const listas = {
+      revisar: archivos.filter(a => a.estado !== 'publicado').map(filaArchivo),
+      faltan: grupos.filter(g => g.sin).map(g => fila(g.nombre, [unir(g.sitios), repetida(g)])),
+      tienen: grupos.filter(g => !g.sin).map(g => {
+        const propio = deArchivo.get(norm(g.nombre));
+        const li = fila(g.nombre, [unir(g.sitios), repetida(g), propio && `En la carpeta: ${propio}`]);
+        li.prepend(miniatura(g.filas[0], li.querySelector('.txt')));
+        return li;
+      })
+    };
+    const secciones = Object.keys(listas).map(id => {
+      const s = $(id), items = listas[id];
+      s.querySelector('ul').append(...items);
+      items.forEach(li => { li.texto = norm([...li.querySelectorAll('.nombre, .dato')].map(n => n.textContent).join(' ')); });
+      if(!items.length && id !== 'revisar') s.append(nodo('p', 'vacio', id === 'faltan' ? 'Todas tienen logo.' : 'Todavía no hay ninguno.'));
+      const atajo = nodo('a');
+      atajo.href = '#' + id;
+      $('atajos').append(atajo);
+      const titulo = s.querySelector('h2').firstChild.textContent.trim();
+      return { s, items, atajo, titulo, fija: id !== 'revisar' };
+    });
+
+    // Buscando, solo se quedan las listas donde hay algo.
+    function filtrar(){
+      const trozos = norm($('q').value).split(' ').filter(Boolean);
+      let total = 0;
+      secciones.forEach(x => {
+        const n = x.items.filter(li => !(li.hidden = !trozos.every(t => li.texto.includes(t)))).length;
+        total += n;
+        x.s.querySelector('.n').textContent = n;
+        x.atajo.textContent = `${x.titulo} (${n})`;
+        x.s.hidden = x.atajo.hidden = !n && (trozos.length > 0 || !x.fija);
+      });
+      $('estado').textContent = total || !trozos.length ? '' : 'No hay nada con ese nombre. Prueba con una sola palabra.';
+      $('aviso').textContent = total && trozos.length ? `${total} ${total === 1 ? 'resultado' : 'resultados'}` : '';
+    }
+    $('q').addEventListener('input', () => {
+      filtrar();
+      // Si estaba al final de la lista, los resultados se quedarían por encima.
+      // Y en el móvil, desde arriba, debajo del teclado.
+      // En el siguiente fotograma, porque al escribir el navegador también mueve la página.
+      requestAnimationFrame(() => {
+        const arriba = document.querySelector('.hero').offsetHeight;
+        if(scrollY > arriba || (innerWidth <= 560 && $('q').value)) scrollTo({ top:arriba, behavior:'instant' });
+      });
+    });
+    filtrar();
+  }
+
+  const leer = url => fetch(url, { cache:'no-cache' }).then(r => { if(!r.ok) throw new Error(r.status); return r.json(); });
+
+  Promise.all([
+    leer('entities.geojson'),
+    leer('logos.json').catch(() => null)   // puede no existir todavía
+  ]).then(([datos, logos]) => {
+    const archivos = logos && Array.isArray(logos.archivos) ? logos.archivos.filter(a => a && a.nombre && a.estado) : [];
+    pintar(datos.features, archivos);
+  }).catch(() => {
+    $('estado').textContent = 'No se han podido cargar las entidades. Recarga la página y, si sigue igual, avisa a Diego.';
+  });
+})();
+</script>
+</body>
+</html>
