@@ -17,10 +17,10 @@ name: Sync Sheet → entities.geojson
 
 on:
   schedule:
-    # Cada hora, en el minuto 17: en punto es cuando GitHub va más saturado y se
-    # salta más ejecuciones programadas. Bajar a '17,47 * * * *' si se quiere más
-    # reactivo.
-    - cron: '17 * * * *'
+    # Cada 15 minutos, lejos de la hora en punto: es cuando GitHub va más saturado
+    # y se salta más ejecuciones programadas. Aun así se salta muchas (con una por
+    # hora pasaban de 3 a 14 h entre dos), de ahí pedirlas tan seguidas.
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 
 # Necesario para que el job pueda commitear el geojson regenerado.

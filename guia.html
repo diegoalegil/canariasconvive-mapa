@@ -135,7 +135,7 @@
     <summary><span class="ico">📍</span> ¿Qué es este sistema?</summary>
     <div class="body">
       <p>Es una forma sencilla de tener <b>mapas web</b> que se mantienen al día <b>solos</b>, sin tocar código: una persona edita una <b>hoja de cálculo</b> (Google Sheets) y, poco después, el mapa de internet refleja los cambios.</p>
-      <p>La idea: en el Drive hay una carpeta <b>«Mapas»</b> y, dentro, <b>una hoja por proyecto</b>. Cada hoja es la <b>fuente de verdad</b> (la lista oficial de entidades, con su ubicación, sector, contacto, etc.). Un proceso automático lee esa hoja cada hora y regenera el mapa.</p>
+      <p>La idea: en el Drive hay una carpeta <b>«Mapas»</b> y, dentro, <b>una hoja por proyecto</b>. Cada hoja es la <b>fuente de verdad</b> (la lista oficial de entidades, con su ubicación, sector, contacto, etc.). Un proceso automático lee esa hoja cada 15 minutos y regenera el mapa.</p>
       <h3>Mapas que hay ahora mismo</h3>
       <ul>
         <li><b>Canarias Convive</b> <span class="pill live">en vivo</span> — <a href="https://diegoalegil.github.io/canariasconvive-mapa/" target="_blank" rel="noopener">ver mapa</a></li>
@@ -156,7 +156,7 @@
         <div class="row"><div class="k">Formulario</div><div class="v">Un Google Forms público donde las entidades piden aparecer en el mapa. Sus respuestas caen en la hoja de peticiones.</div></div>
         <div class="row"><div class="k">Hoja de peticiones</div><div class="v">Donde llegan las respuestas del formulario para <b>revisarlas</b> antes de publicarlas (la «sala de espera»).</div></div>
         <div class="row"><div class="k">El mapa web</div><div class="v">La página pública que ve todo el mundo. Carga los datos ya procesados; no se toca a mano.</div></div>
-        <div class="row"><div class="k">El «motor»</div><div class="v">Un proceso automático (en GitHub) que cada hora lee la hoja oficial y actualiza el mapa.</div></div>
+        <div class="row"><div class="k">El «motor»</div><div class="v">Un proceso automático (en GitHub) que cada 15 minutos lee la hoja oficial y actualiza el mapa.</div></div>
       </div>
     </div>
   </details>
@@ -176,11 +176,11 @@
       <h3>2) De la lista oficial al mapa</h3>
       <div class="flow">
         <div class="step">Hoja oficial</div><div class="arrow">→</div>
-        <div class="step">El motor (cada hora)</div><div class="arrow">→</div>
+        <div class="step">El motor (cada 15 min)</div><div class="arrow">→</div>
         <div class="step">Archivo de datos</div><div class="arrow">→</div>
         <div class="step">El mapa</div>
       </div>
-      <p class="lead-in">Cada hora, el motor lee la hoja oficial, prepara un archivo de datos y el mapa lo muestra. Por eso un cambio en la hoja tarda <b>hasta una hora</b> en verse en el mapa.</p>
+      <p class="lead-in">Cada 15 minutos, el motor lee la hoja oficial, prepara un archivo de datos y el mapa lo muestra. Por eso un cambio en la hoja suele tardar <b>menos de una hora</b> en verse en el mapa, aunque algunos días puede tardar más.</p>
       <div class="callout tip">💡 <b>Regla de oro:</b> si quieres que algo salga en el mapa, tiene que estar en la <b>hoja oficial</b> y tener <b>latitud y longitud</b> válidas.</div>
     </div>
   </details>
@@ -271,7 +271,7 @@
       </ul>
       <h3>Sincronización Sheet → mapa</h3>
       <ul>
-        <li>Una <b>GitHub Action</b> (<code>.github/workflows/sync-sheet.yml</code>) se ejecuta cada hora (o a mano con «Run workflow»).</li>
+        <li>Una <b>GitHub Action</b> (<code>.github/workflows/sync-sheet.yml</code>) se ejecuta cada 15 minutos (o a mano con «Run workflow»).</li>
         <li>Lee la hoja con una <b>cuenta de servicio</b> de Google; su clave va como <i>secret</i> en GitHub (<code>GCP_SA_KEY</code>), nunca en el código.</li>
         <li>Regenera <code>entities.geojson</code>; el mapa lo carga. Cada columna no bloqueada se vuelca como dimensión de filtro.</li>
         <li>Después, <code>scripts/logos.py</code> lee la carpeta «Logos del mapa» con la misma cuenta, deja los logos en <code>logos/</code> y apunta en <code>logos.json</code> qué pasó con cada archivo. Si un nombre deja dudas, no publica el logo. Si Drive falla, se quedan los que había.</li>
@@ -298,7 +298,7 @@
       <h3>Una entidad no aparece en el mapa</h3>
       <p>Casi siempre es por las <b>coordenadas</b>: si una fila no tiene Latitud/Longitud válidas, el motor la salta. Revisa que estén rellenas y bien.</p>
       <h3>Hice un cambio y no se ve</h3>
-      <p>La actualización es <b>cada hora</b>. Espera un rato o, si tienes acceso a GitHub, lanza la sincronización a mano con «Run workflow».</p>
+      <p>La actualización es <b>cada 15 minutos</b>, aunque a veces se retrasa. Espera un rato o, si tienes acceso a GitHub, lanza la sincronización a mano con «Run workflow».</p>
       <h3>Subí un logo y no sale</h3>
       <p>Tarda unas horas. Si al día siguiente sigue sin salir, míralo en la <a href="logos.html">página de los logos</a>: ahí pone qué le pasa a cada archivo y cómo se arregla.</p>
       <h3>Al promover dice «0 movidas»</h3>

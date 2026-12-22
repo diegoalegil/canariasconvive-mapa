@@ -31,13 +31,13 @@ La fuente de verdad es un **Google Sheet** del equipo. El mapa **no** tiene los 
 
 ```
 Formulario de alta  →  Hoja oficial "Canarias Convive" (Google Sheets)
-                    →  GitHub Actions  (cada hora)
+                    →  GitHub Actions  (cada 15 min)
                     →  entities.geojson
                     →  Mapa
 ```
 
 - El equipo aprueba las entidades en la hoja oficial.
-- Una **GitHub Action** (`.github/workflows/sync-sheet.yml`) lee la hoja **cada hora** y regenera `entities.geojson`.
+- Una **GitHub Action** (`.github/workflows/sync-sheet.yml`) lee la hoja **cada 15 minutos** (GitHub se salta algunas, así que a veces tarda más) y regenera `entities.geojson`.
 - El mapa carga ese archivo → cualquier **alta, cambio o baja** en la hoja se ve en el mapa en **menos de una hora**, sin tocar nada.
 - Los **logos** se sueltan en una carpeta de Drive con el nombre de la entidad. La misma Action los empareja, los convierte y los publica (`scripts/logos.py`); en [`logos.html`](https://diegoalegil.github.io/canariasconvive-mapa/logos.html) se ve cuáles faltan.
 - Cada sync **valida las ubicaciones** (coordenadas dentro de Canarias y en tierra, isla y municipio coherentes con el punto) y publica el resultado en el resumen del run, para corregir el Sheet en cuanto un dato venga mal.
@@ -66,7 +66,7 @@ La página `canariasconvive.com/mapa-interactivo/` (WordPress, plantilla en blan
 - [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/) v3.21 + [supercluster](https://github.com/mapbox/supercluster) v8 (clustering anclado en tierra).
 - JavaScript *vanilla*, sin frameworks ni *build*.
 - **GitHub Pages** — hosting del visor y los datos.
-- **GitHub Actions** — sincronización horaria con el Google Sheet (vía *service account*).
+- **GitHub Actions** — sincronización cada 15 minutos con el Google Sheet (vía *service account*).
 - Estilo: `mapbox://styles/canarias-convive/cmpeoky6e001s01sc9al820l5`. Terreno: `mapbox://mapbox.mapbox-terrain-dem-v1`.
 
 ## Estructura
@@ -92,7 +92,7 @@ La página `canariasconvive.com/mapa-interactivo/` (WordPress, plantilla en blan
 ├── captura-mapa.webp     # Captura del visor en producción
 ├── captura-web.webp      # Captura de la página de agentes en canariasconvive.com
 └── .github/workflows/
-    ├── sync-sheet.yml     # Sincronización horaria: hoja → entities.geojson, y logos
+    ├── sync-sheet.yml     # Sincronización cada 15 min: hoja → entities.geojson, y logos
     └── probar-logos.yml   # Pruebas de scripts/logos.py cuando cambia
 ```
 
