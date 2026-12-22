@@ -4029,7 +4029,8 @@
      "Municipio": "Santa Cruz de Tenerife",
      "Provincia": "Santa Cruz de Tenerife",
      "Entidades RECEX": "No"
-    }
+    },
+    "logo_file": "logos/124d5eb3-8c9f-43c9-9385-d187b5f82007-141e93fabb.png"
    }
   },
   {
@@ -9505,22 +9506,22 @@
     "twitter": "",
     "address": "Calle Miraflores, 8  piso 5 dcha Santa Cruz de Tenerife, 38003",
     "municipality": "Santa Cruz de Tenerife",
-    "province": "Las Palmas",
+    "province": "Santa Cruz de Tenerife",
     "phones": [
      "922 888 514 / 627 030 407"
     ],
     "emails": [
      "coordinacion@arenaylaurisilva.org"
     ],
-    "island": "Fuerteventura",
+    "island": "Tenerife",
     "logo": "",
     "_filters": {
      "Sector": "Sector servicios sociales",
      "Tipología": "Asociación Formal de Mujeres",
      "Protagonista": "Recursos técnicos y profesionales",
-     "Isla": "Fuerteventura",
+     "Isla": "Tenerife",
      "Municipio": "Santa Cruz de Tenerife",
-     "Provincia": "Las Palmas",
+     "Provincia": "Santa Cruz de Tenerife",
      "Entidades RECEX": "No"
     }
    }
@@ -9939,7 +9940,7 @@
    },
    "properties": {
     "id": "ce490b66-b7ce-47d4-af69-a5c30666acfd",
-    "name": "ASOCIACION DE MUJERES GARA",
+    "name": "Asociacion de Mujeres Gara",
     "sector": "Sector ciudadano",
     "typology": "Asociación Formal de Mujeres",
     "protagonist": "Recursos técnicos y profesionales",
@@ -9980,7 +9981,7 @@
    },
    "properties": {
     "id": "3870ca80-e9a3-45a5-9022-b5ec91078be4",
-    "name": "ASOCUBA (ASOCIACION DE CUBANOS EN LA PALMA)",
+    "name": "Asocuba (Asociación de cubanos en la Palma)",
     "sector": "Sector ciudadano",
     "typology": "Asociación formal de personas migradas",
     "protagonist": "Ciudadanía",
@@ -10021,7 +10022,7 @@
    },
    "properties": {
     "id": "e59e2740-ca3a-45c5-8bdd-1dec0ba7e4ea",
-    "name": "ASOCIACIÓN CULTURAL Y DEPORTIVA APORTA",
+    "name": "Asociación cultural y deportiva Aporta",
     "sector": "Sector ciudadano",
     "typology": "Asociación cultural",
     "protagonist": "Ciudadanía",
@@ -10062,7 +10063,7 @@
    },
    "properties": {
     "id": "9fc39765-47dc-4603-a700-1e233c46df19",
-    "name": "ASOCIACION PARA LA PARTICIPACION E INTEGRACION SOCIAL FACTORIA SOCIAL",
+    "name": "Asociacion Para La Participacion e Integracion Social Factoría Social",
     "sector": "Sector servicios sociales",
     "typology": "ONG (prestadora de servicios / gestora de fondos públicos-privados)",
     "protagonist": "Recursos técnicos y profesionales",
@@ -10141,7 +10142,7 @@
    },
    "properties": {
     "id": "e4eee6fa-4ad3-4a03-9677-571b8a725462",
-    "name": "COLEGIO DE CIENCIAS POLÍTICAS Y SOCIOLOGÍA DE CANARIAS",
+    "name": "Colegio De Ciencias Políticas y Sociología De Canarias",
     "sector": "",
     "typology": "",
     "protagonist": "",
@@ -10299,7 +10300,7 @@
    },
    "properties": {
     "id": "2a770dc7-65b4-4abb-a64a-60db03629e4f",
-    "name": "ASOCIACION THE MONKEY GIRL ONG PARA LA AYUDA EN GAMBIA",
+    "name": "Asociación The Monkey Girl ONG para la Ayuda En Gambia",
     "sector": "Sector ciudadano",
     "typology": "Asociación formal de personas migradas",
     "protagonist": "Ciudadanía",
@@ -10504,7 +10505,7 @@
    },
    "properties": {
     "id": "14541694-44f0-407f-9660-821000cf04da",
-    "name": "ASOCIACIÓN IN GÉNERO",
+    "name": "Asociación In Género",
     "sector": "Sector ciudadano",
     "typology": "Asociación Formal de Mujeres",
     "protagonist": "Recursos técnicos y profesionales",
@@ -10668,7 +10669,7 @@
    },
    "properties": {
     "id": "b5e15334-7596-479c-b07d-c8d539d57340",
-    "name": "ASOCIACIÓN IN GÉNERO",
+    "name": "Asociación In Género",
     "sector": "Sector ciudadano",
     "typology": "Asociación Formal de Mujeres",
     "protagonist": "Recursos técnicos y profesionales",
